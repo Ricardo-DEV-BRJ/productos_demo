@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#091a12" />
+  <path
+    d="M14 12h36v24c0 11-18 18-18 18S14 47 14 36V12z"
+    fill="#F7D12E"
+    stroke="#0E2A5C"
+    stroke-width="2.5"
+  />
+  <text
+    x="32"
+    y="37"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-weight="900"
+    font-size="20"
+    fill="#0E2A5C"
+    letter-spacing="-0.5"
+  >
+    CZ
+  </text>
+</svg>
